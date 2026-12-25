@@ -1,0 +1,11 @@
+{
+    "name": "Banking",
+    "alias": "banking",
+    "description": "Banking \u2014 a standalone child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Banking\\Providers\\BankingTemplateServiceProvider"
+    ],
+    "files": []
+}

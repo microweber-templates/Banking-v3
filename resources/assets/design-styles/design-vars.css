@@ -1,0 +1,71 @@
+/* =============================================================================
+   Banking template — design tokens (design-vars layer).
+   Ported from the legacy Banking (Big-family) assets/design-styles/design-vars.css
+   to match the Base/Events design-styles/design-vars.css pattern.
+   Contains ONLY :root custom properties.
+
+   Loaded by Base's master.blade.php as the child design-vars link:
+   AFTER Base's default design-vars.css (so this template's identity wins) and
+   BEFORE the saved colour scheme + live_edit.css (so user/Live-Edit edits win).
+   ============================================================================= */
+:root {
+    --mw-font-family-sans-serif: Jost, sans-serif;
+
+    --mw-background-color: #ffffff;
+    --mw-section-background-color: #ffffff;
+    --mw-body-color: #212529;
+    --mw-body-font-size: 16px;
+
+    --mw-primary-color: #f4a261;
+    --mw-secondary: #e76f51;
+    --mw-link-color: #f4a261;
+    --mw-paragraph-color: #212529;
+    --mw-heading-color: #11161c;
+
+    --mw-header-background-color: #ffffff;
+    --mw-header-link-color: #11161c;
+    --mw-header-link-hover-color: #f4a261;
+    --mw-header-font-size: 16px;
+
+    --mw-top-header-background-color: #000000;
+    --mw-top-header-primary-color: #f4a261;
+    --mw-top-header-link-color: #ffffff;
+    --mw-top-header-link-hover-color: #f4a261;
+    --mw-top-header-button-background-color: #f4a261;
+    --mw-top-header-button-text-color: #ffffff;
+
+    --mw-footer-background-color: #0e1116;
+    --mw-footer-text-color: #c7ccd4;
+    --mw-footer-link-color: #ffffff;
+    --mw-footer-hover-link-color: #f4a261;
+    --mw-footer-primary-color: #f4a261;
+    --mw-footer-font-size: 16px;
+
+    --mw-btn-border-radius: 33px;
+    --mw-btn-border-size: 2px;
+    --mw-btn-border-style: solid;
+    --mw-btn-padding-block: 15px;
+    --mw-btn-padding-inline: 28px;
+    --mw-btn-font-size: 16px;
+    --mw-btn-background-color: #f4a261;
+    --mw-btn-background-hover-color: #e76f51;
+    --mw-btn-text-color: #ffffff;
+    --mw-btn-text-hover-color: #ffffff;
+    --mw-btn-border-color: #f4a261;
+
+    --mw-btn-secondary-background-color: #e76f51;
+    --mw-btn-secondary-background-hover-color: #f4a261;
+    --mw-btn-secondary-text-color: #ffffff;
+    --mw-btn-secondary-border-color: #e76f51;
+
+    --mw-btn-outline-background-color: transparent;
+    --mw-btn-outline-background-hover-color: #f4a261;
+    --mw-btn-outline-text-color: #f4a261;
+    --mw-btn-outline-text-hover-color: #ffffff;
+    --mw-btn-outline-border-color: #f4a261;
+
+    --mw-heading-one: 64px;
+    --mw-heading-two: 44px;
+    --mw-heading-three: 32px;
+    --mw-line-height: 1.6;
+}
