@@ -66,9 +66,9 @@ description: Home
 
             <section class="bk-hero" id="top" style="background-image:url('{{ template_asset('img/hero.jpg') }}')">
                 <div class="bk-hero-inner">
-                    <h1>Describe your company</h1>
-                    <p>Describe your company and services with a few words and explain why you are the best choice for your customers.</p>
-                    <a class="bk-btn" href="#services">Call to action</a>
+                    <h1>Banking that moves at the speed of your life</h1>
+                    <p>Everyday accounts, smart investing and real human support &mdash; all in one simple, secure place built to help you grow with confidence.</p>
+                    <a class="bk-btn" href="#services">Open an account</a>
                 </div>
             </section>
 
